@@ -2,6 +2,8 @@
 
 A simple React app that calculates yearly investment growth based on user inputs.
 
+![investment-calculator](public/screenshot.png)
+
 ## Quick Start
 
 ```bash
